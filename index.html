@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subway Knowledge Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">SUBWAY</div>
+        <div class="header-title">KNOWLEDGE HUB</div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h1>Subway Knowledge Hub</h1>
+            <p>
+                Important documents, training plans, audit guidelines
+                and operational resources in one place.
+            </p>
+        </section>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search documents..."
+            >
+        </div>
+
+        <h2 class="section-heading" id="sectionHeading">
+            Documents & Resources
+        </h2>
+
+        <section class="resource-grid" id="resourceList"></section>
+
+        <p id="noResults" class="no-results" hidden>
+            No documents found.
+        </p>
+
+        <button id="backBtn" class="back-btn" hidden>
+            ← Back to Home
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Subway Knowledge Hub | Training & Operations</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
