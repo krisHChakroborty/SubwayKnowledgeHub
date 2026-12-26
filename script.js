@@ -159,11 +159,11 @@ const folders = {
         {
             title: "Sandwich Making SOP",
 
-            description: "Standard sandwich preparation procedure.",
+            description: "Open the Subway GuideBook 2027 web SOP for sandwich preparation.",
 
             icon: "🥪",
 
-            file: "pdfs/Sandwich-Making-SOP.pdf"
+            url: "https://krishchakroborty.github.io/SubwayGuideBook2027/"
         },
 
         {
@@ -346,6 +346,28 @@ function createFileCard(item) {
     const actions = document.createElement("div");
 
     actions.className = "file-actions";
+
+
+    /* EXTERNAL LINK BUTTON */
+
+    if (item.url) {
+
+        const openLink = document.createElement("a");
+
+        openLink.className = "open-link";
+
+        openLink.href = item.url;
+
+        openLink.target = "_blank";
+
+        openLink.rel = "noopener noreferrer";
+
+        openLink.textContent = "Open SOP Guide";
+
+
+        actions.append(openLink);
+
+    }
 
 
     /* PDF BUTTONS */
