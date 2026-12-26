@@ -1,4 +1,3 @@
-
 /* ==========================================
    SUBWAY KNOWLEDGE HUB
    MAIN RESOURCE DATA
@@ -14,6 +13,14 @@ const resources = [
         title: "REV 2027",
         description: "Restaurant Excellence Visit 2027 documents and audit preparation.",
         icon: "📘",
+        type: "folder"
+    },
+
+    {
+        id: "rev_comparison",
+        title: "REV 2027 vs 2026",
+        description: "Q3 FY27 vs Q1 2026 comparative overview, scoring, and auto-fail rules.",
+        icon: "📊",
         type: "folder"
     },
 
@@ -92,27 +99,27 @@ const folders = {
 
             icon: "📊",
 
-            file: "pdfs/REV-2026-vs-REV-2027.pdf"
+            file: "pdfs/REV 2027 vs 2026.pdf"
         },
 
         {
-            title: "SOC 1 to 5 + MOC",
+            title: "Revised SOC 1 till 5 + MOC",
 
-            description: "Store Operations Checklist and Management Operations Checklist.",
+            description: "Store Operations Checklists (SOC 1–5) and Management Observation Checklist.",
 
             icon: "📚",
 
-            file: "pdfs/SOC-1-to-5-MOC.pdf"
+            file: "pdfs/Revised SOC 1 till 5 + MOC.pdf"
         },
 
         {
             title: "MIT Training Plan",
 
-            description: "Manager in Training learning plan.",
+            description: "30-day Manager in Training learning plan, SOCs, and assessments.",
 
             icon: "🎓",
 
-            file: "pdfs/MIT-Training-Plan.pdf"
+            file: "pdfs/MIT Training Plan.pdf"
         },
 
         {
@@ -123,6 +130,23 @@ const folders = {
             icon: "👨‍🍳",
 
             file: "pdfs/New-OJT-Plan-SA.pdf"
+        }
+
+    ],
+
+
+    /* REV 2027 vs 2026 */
+
+    rev_comparison: [
+
+        {
+            title: "REV 2027 vs 2026 Comparison Guide",
+
+            description: "45 questions, 85 max points, A–F grading thresholds, and 11 auto-fail rules.",
+
+            icon: "📊",
+
+            file: "pdfs/REV 2027 vs 2026.pdf"
         }
 
     ],
@@ -143,6 +167,16 @@ const folders = {
         },
 
         {
+            title: "Revised SOC 1 till 5 + MOC",
+
+            description: "Station Observation Checklists including Sandwich Making & MOC.",
+
+            icon: "📚",
+
+            file: "pdfs/Revised SOC 1 till 5 + MOC.pdf"
+        },
+
+        {
             title: "Sandwich Making Training Video",
 
             description: "Watch the sandwich making training video.",
@@ -158,6 +192,16 @@ const folders = {
     /* MY CERTIFICATIONS */
 
     certifications: [
+
+        {
+            title: "MIT Training Plan",
+
+            description: "Manager in Training 30-day training plan & assessment tracker.",
+
+            icon: "🎓",
+
+            file: "pdfs/MIT Training Plan.pdf"
+        },
 
         {
             title: "My Certifications",
