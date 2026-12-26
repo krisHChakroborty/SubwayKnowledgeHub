@@ -4,53 +4,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Subway Knowledge Hub</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- HEADER -->
     <header class="header">
-        <div class="logo">SUBWAY</div>
-        <div class="header-title">KNOWLEDGE HUB</div>
-    </header>
 
-    <main class="container">
+        <div class="brand">
+            <div class="logo">S</div>
 
-        <section class="welcome">
-            <h1>Subway Knowledge Hub</h1>
-            <p>
-                Important documents, training plans, audit guidelines
-                and operational resources in one place.
-            </p>
-        </section>
-
-        <div class="search-box">
-            <input
-                type="text"
-                id="searchInput"
-                placeholder="Search documents..."
-            >
+            <div class="brand-text">
+                <h1>SUBWAY</h1>
+                <p>KNOWLEDGE HUB</p>
+            </div>
         </div>
 
-        <h2 class="section-heading" id="sectionHeading">
-            Documents & Resources
-        </h2>
+        <div class="header-right">
+            TRAIN • LEARN • GROW
+        </div>
 
-        <section class="resource-grid" id="resourceList"></section>
+    </header>
 
-        <p id="noResults" class="no-results" hidden>
-            No documents found.
-        </p>
 
-        <button id="backBtn" class="back-btn" hidden>
-            ← Back to Home
-        </button>
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome">
+
+            <div class="welcome-content">
+
+                <span class="eyebrow">
+                    WELCOME TO YOUR TRAINING CENTRE
+                </span>
+
+                <h2>
+                    Everything you need to know,
+                    in one place.
+                </h2>
+
+                <p>
+                    Access Subway training documents, restaurant
+                    standards, operational guides, SOPs and certifications.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search documents, training, SOPs..."
+                    autocomplete="off"
+                >
+
+                <button id="clearSearch" type="button">
+                    ×
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESOURCE SECTION -->
+        <section class="library-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">
+                        RESOURCE LIBRARY
+                    </span>
+
+                    <h2 id="pageTitle">
+                        Learning Categories
+                    </h2>
+                </div>
+
+                <button
+                    id="backButton"
+                    class="back-button"
+                    type="button"
+                    hidden
+                >
+                    ← Back
+                </button>
+
+            </div>
+
+
+            <!-- CARDS -->
+            <div id="resourceGrid" class="resource-grid">
+            </div>
+
+        </section>
+
+
+        <!-- INFORMATION -->
+        <section class="information">
+
+            <div class="info-icon">📚</div>
+
+            <div>
+                <h3>Knowledge is the key to excellence.</h3>
+
+                <p>
+                    Use this platform to learn Subway standards,
+                    improve operational knowledge and prepare
+                    for restaurant audits.
+                </p>
+            </div>
+
+        </section>
 
     </main>
 
-    <footer>
-        <p>Subway Knowledge Hub | Training & Operations</p>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h3>SUBWAY KNOWLEDGE HUB</h3>
+
+        <p>
+            Training and Learning Resource Centre
+        </p>
+
+        <small>
+            Learn Today. Lead Tomorrow.
+        </small>
+
     </footer>
+
 
     <script src="script.js"></script>
 

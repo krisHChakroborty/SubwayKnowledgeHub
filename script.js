@@ -1,309 +1,600 @@
 
+/* ==========================================
+   SUBWAY KNOWLEDGE HUB
+   MAIN RESOURCE DATA
+========================================== */
+
+
+/* HOME CATEGORIES */
+
 const resources = [
 
     {
-        id: 1,
+        id: "rev",
         title: "REV 2027",
-        description: "Revised REV 2027 audit standards, scoring system, grade thresholds and audit requirements.",
-        type: "PDF",
-        icon: "📕",
-        file: "pdfs/REV-2027.pdf",
-        keywords: "rev 2027 audit scoring grade"
-    },
-
-    {
-        id: 2,
-        title: "11 REV Auto-Fail Posters",
-        description: "Collection of 11 important REV automatic-fail posters for store reference.",
-        type: "PDF",
-        icon: "⚠️",
-        file: "pdfs/11-REV-Auto-Fail-Posters.pdf",
-        keywords: "rev auto fail posters"
-    },
-
-    {
-        id: 3,
-        title: "Mandatory Store Documents & Checklist",
-        description: "Mandatory documents and checklists required at store level for FDA visits and the new REV 2027 audit.",
-        type: "PDF",
-        icon: "📋",
-        file: "pdfs/Mandatory-Store-Documents-Checklist.pdf",
-        keywords: "mandatory documents checklist FDA"
-    },
-
-    {
-        id: 4,
-        title: "REV 2026 vs REV 2027",
-        description: "Comparison of REV 2026 and REV 2027, including important changes and updated requirements.",
-        type: "PDF",
-        icon: "📊",
-        file: "pdfs/REV-2026-vs-REV-2027.pdf",
-        keywords: "rev 2026 2027 comparison"
-    },
-
-    {
-        id: 5,
-        title: "SOC 1 to 5 + MOC",
-        description: "Complete SOC 1, SOC 2, SOC 3, SOC 4, SOC 5 and MOC training reference.",
-        type: "PDF",
+        description: "Restaurant Excellence Visit 2027 documents and audit preparation.",
         icon: "📘",
-        file: "pdfs/SOC-1-to-5-MOC.pdf",
-        keywords: "SOC MOC training"
+        type: "folder"
     },
 
     {
-        id: 6,
-        title: "MIT Training Plan",
-        description: "Manager in Training programme and training plan.",
-        type: "PDF",
-        icon: "🎓",
-        file: "pdfs/MIT-Training-Plan.pdf",
-        keywords: "MIT manager training plan"
+        id: "sandwich",
+        title: "Sandwich Making Process",
+        description: "Sandwich preparation SOP, training and videos.",
+        icon: "🥪",
+        type: "folder"
     },
 
     {
-        id: 7,
-        title: "New OJT Plan (SA)",
-        description: "New On-the-Job Training plan for SA.",
-        type: "PDF",
-        icon: "📝",
-        file: "pdfs/New-OJT-Plan-SA.pdf",
-        keywords: "new OJT plan SA"
-    },
-
-    {
-        id: 8,
+        id: "certifications",
         title: "My Certifications",
-        description: "Your personal Subway training certificates and completed course certifications.",
-        type: "My Certificates",
-        icon: "🏆",
-        action: "certifications",
-        keywords: "my certifications certificates training"
+        description: "Your training and certification records.",
+        icon: "🏅",
+        type: "folder"
     },
 
     {
-        id: 9,
+        id: "documents",
         title: "My Documents",
-        description: "Your personal documents and additional Subway reference files.",
-        type: "Personal Documents",
-        icon: "📁",
-        action: "documents",
-        keywords: "my documents personal files"
+        description: "Your personal work-related documents.",
+        icon: "📂",
+        type: "folder"
     }
 
 ];
 
 
-/* PERSONAL CERTIFICATIONS */
-
-const myCertifications = [
-
-    {
-        id: 101,
-        title: "My Certification 1",
-        description: "Add your certificate PDF here.",
-        type: "PDF",
-        icon: "🏅",
-        file: "my-certifications/certificate-1.pdf",
-        keywords: "certificate certification"
-    },
-
-    {
-        id: 102,
-        title: "My Certification 2",
-        description: "Add another certificate PDF here.",
-        type: "PDF",
-        icon: "🏅",
-        file: "my-certifications/certificate-2.pdf",
-        keywords: "certificate certification"
-    }
-
-];
+/* ==========================================
+   FOLDER DOCUMENTS
+========================================== */
 
 
-/* MY DOCUMENTS */
+const folders = {
 
-const myDocuments = [
+    /* REV 2027 */
 
-    {
-        id: 201,
-        title: "My Document 1",
-        description: "Your personal Subway document.",
-        type: "PDF",
-        icon: "📄",
-        file: "my-documents/document-1.pdf",
-        keywords: "my document"
-    },
+    rev: [
 
-    {
-        id: 202,
-        title: "My Document 2",
-        description: "Additional personal reference document.",
-        type: "PDF",
-        icon: "📄",
-        file: "my-documents/document-2.pdf",
-        keywords: "my document"
-    }
+        {
+            title: "REV 2027 EMEA Guidebook",
 
-];
+            description: "Complete Restaurant Excellence Visit 2027 guidebook.",
+
+            icon: "📕",
+
+            file: "pdfs/REV-2027/REV 2027 EMEA GUIDEBOOK (1).pdf"
+        },
+
+        {
+            title: "11 REV Auto-Fail Posters",
+
+            description: "Important automatic fail conditions and posters.",
+
+            icon: "🚨",
+
+            file: "pdfs/11-REV-Auto-Fail-Posters.pdf"
+        },
+
+        {
+            title: "Mandatory Store Documents & Checklist",
+
+            description: "Documents and checklists required at store level.",
+
+            icon: "📋",
+
+            file: "pdfs/Mandatory-Store-Documents-Checklist.pdf"
+        },
+
+        {
+            title: "REV 2026 vs REV 2027",
+
+            description: "Comparison of REV 2026 and REV 2027 changes.",
+
+            icon: "📊",
+
+            file: "pdfs/REV-2026-vs-REV-2027.pdf"
+        },
+
+        {
+            title: "SOC 1 to 5 + MOC",
+
+            description: "Store Operations Checklist and Management Operations Checklist.",
+
+            icon: "📚",
+
+            file: "pdfs/SOC-1-to-5-MOC.pdf"
+        },
+
+        {
+            title: "MIT Training Plan",
+
+            description: "Manager in Training learning plan.",
+
+            icon: "🎓",
+
+            file: "pdfs/MIT-Training-Plan.pdf"
+        },
+
+        {
+            title: "New OJT Plan (SA)",
+
+            description: "On-the-job training plan for Sandwich Artist.",
+
+            icon: "👨‍🍳",
+
+            file: "pdfs/New-OJT-Plan-SA.pdf"
+        }
+
+    ],
 
 
-const resourceList = document.getElementById("resourceList");
+    /* SANDWICH MAKING PROCESS */
+
+    sandwich: [
+
+        {
+            title: "Sandwich Making SOP",
+
+            description: "Standard sandwich preparation procedure.",
+
+            icon: "🥪",
+
+            file: "pdfs/Sandwich-Making-SOP.pdf"
+        },
+
+        {
+            title: "Sandwich Making Training Video",
+
+            description: "Watch the sandwich making training video.",
+
+            icon: "🎬",
+
+            video: "videos/sandwich-making.mp4"
+        }
+
+    ],
+
+
+    /* MY CERTIFICATIONS */
+
+    certifications: [
+
+        {
+            title: "My Certifications",
+
+            description: "Your personal training and certification document.",
+
+            icon: "🏅",
+
+            file: "pdfs/My-Certifications.pdf"
+        }
+
+    ],
+
+
+    /* MY DOCUMENTS */
+
+    documents: [
+
+        {
+            title: "My Documents",
+
+            description: "Your personal documents and records.",
+
+            icon: "📁",
+
+            file: "pdfs/My-Documents.pdf"
+        }
+
+    ]
+
+};
+
+
+/* ==========================================
+   HTML ELEMENTS
+========================================== */
+
+
+const resourceGrid = document.getElementById("resourceGrid");
+
+const pageTitle = document.getElementById("pageTitle");
+
+const backButton = document.getElementById("backButton");
+
 const searchInput = document.getElementById("searchInput");
-const noResults = document.getElementById("noResults");
-const sectionHeading = document.getElementById("sectionHeading");
-const backBtn = document.getElementById("backBtn");
 
-let currentSection = "home";
+const clearSearch = document.getElementById("clearSearch");
 
 
-/* DISPLAY CARDS */
+/* CURRENT PAGE */
 
-function displayResources(data) {
+let currentFolder = null;
 
-    const searchText = searchInput.value.toLowerCase().trim();
 
-    const filteredResources = data.filter(resource => {
+/* ==========================================
+   CREATE FOLDER CARD
+========================================== */
 
-        const searchableText = (
-            resource.title + " " +
-            resource.description + " " +
-            resource.keywords
-        ).toLowerCase();
 
-        return searchableText.includes(searchText);
+function createFolderCard(item) {
+
+    const card = document.createElement("article");
+
+    card.className = "resource-card";
+
+
+    const icon = document.createElement("div");
+
+    icon.className = "card-icon";
+
+    icon.textContent = item.icon;
+
+
+    const heading = document.createElement("h3");
+
+    heading.textContent = item.title;
+
+
+    const description = document.createElement("p");
+
+    description.textContent = item.description;
+
+
+    const button = document.createElement("button");
+
+    button.className = "card-action";
+
+    button.textContent = "Open Folder →";
+
+    button.type = "button";
+
+
+    button.addEventListener("click", function () {
+
+        openFolder(item.id, item.title);
 
     });
 
-    resourceList.innerHTML = "";
 
-    filteredResources.forEach(resource => {
+    card.append(
+        icon,
+        heading,
+        description,
+        button
+    );
 
-        const card = document.createElement("div");
-        card.className = "resource-card";
 
-        const icon = document.createElement("div");
-        icon.className = "resource-icon";
-        icon.textContent = resource.icon;
+    return card;
 
-        const type = document.createElement("span");
-        type.className = "resource-type";
-        type.textContent = resource.type;
+}
 
-        const title = document.createElement("h3");
-        title.textContent = resource.title;
 
-        const description = document.createElement("p");
-        description.textContent = resource.description;
+/* ==========================================
+   CREATE FILE CARD
+========================================== */
 
-        const link = document.createElement("a");
-        link.className = "resource-link";
-        link.textContent = resource.action ? "Open" : "Open PDF";
 
-        if (resource.action) {
+function createFileCard(item) {
 
-            link.href = "#";
-            link.addEventListener("click", function(event) {
-                event.preventDefault();
-                openSection(resource.action);
-            });
+    const card = document.createElement("article");
+
+    card.className = "resource-card";
+
+
+    const icon = document.createElement("div");
+
+    icon.className = "card-icon";
+
+    icon.textContent = item.icon;
+
+
+    const heading = document.createElement("h3");
+
+    heading.textContent = item.title;
+
+
+    const description = document.createElement("p");
+
+    description.textContent = item.description;
+
+
+    const actions = document.createElement("div");
+
+    actions.className = "file-actions";
+
+
+    /* PDF BUTTONS */
+
+    if (item.file) {
+
+        const openButton = document.createElement("a");
+
+        openButton.className = "open-link";
+
+        openButton.href = item.file;
+
+        openButton.target = "_blank";
+
+        openButton.rel = "noopener";
+
+        openButton.textContent = "Open PDF";
+
+
+        const downloadButton = document.createElement("a");
+
+        downloadButton.className = "download-link";
+
+        downloadButton.href = item.file;
+
+        downloadButton.download = "";
+
+        downloadButton.textContent = "Download";
+
+
+        actions.append(
+            openButton,
+            downloadButton
+        );
+
+    }
+
+
+    /* VIDEO BUTTONS */
+
+    if (item.video) {
+
+        const playButton = document.createElement("a");
+
+        playButton.className = "open-link";
+
+        playButton.href = item.video;
+
+        playButton.target = "_blank";
+
+        playButton.rel = "noopener";
+
+        playButton.textContent = "Play Video";
+
+
+        const downloadButton = document.createElement("a");
+
+        downloadButton.className = "download-link";
+
+        downloadButton.href = item.video;
+
+        downloadButton.download = "";
+
+        downloadButton.textContent = "Download";
+
+
+        actions.append(
+            playButton,
+            downloadButton
+        );
+
+    }
+
+
+    card.append(
+        icon,
+        heading,
+        description,
+        actions
+    );
+
+
+    return card;
+
+}
+
+
+/* ==========================================
+   RENDER RESOURCES
+========================================== */
+
+
+function render(items) {
+
+    resourceGrid.replaceChildren();
+
+
+    if (!items.length) {
+
+        const empty = document.createElement("div");
+
+        empty.className = "empty";
+
+        empty.textContent = "No matching resources found.";
+
+        resourceGrid.appendChild(empty);
+
+        return;
+
+    }
+
+
+    items.forEach(function (item) {
+
+        let card;
+
+
+        if (item.type === "folder") {
+
+            card = createFolderCard(item);
 
         } else {
 
-            link.href = resource.file;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
+            card = createFileCard(item);
 
         }
 
-        card.appendChild(icon);
-        card.appendChild(type);
-        card.appendChild(title);
-        card.appendChild(description);
-        card.appendChild(link);
 
-        resourceList.appendChild(card);
+        resourceGrid.appendChild(card);
 
     });
-
-    noResults.hidden = filteredResources.length > 0;
 
 }
 
 
-/* OPEN PERSONAL SECTION */
+/* ==========================================
+   OPEN FOLDER
+========================================== */
 
-function openSection(section) {
 
-    currentSection = section;
+function openFolder(id, title) {
+
+    if (!folders[id]) return;
+
+
+    currentFolder = id;
+
+
+    pageTitle.textContent = title;
+
+
+    backButton.hidden = false;
+
 
     searchInput.value = "";
 
-    if (section === "certifications") {
+    clearSearch.style.display = "none";
 
-        sectionHeading.textContent = "My Certifications";
-        displayResources(myCertifications);
 
-    } else if (section === "documents") {
-
-        sectionHeading.textContent = "My Documents";
-        displayResources(myDocuments);
-
-    }
-
-    backBtn.hidden = false;
-
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
+    render(folders[id]);
 
 }
 
 
-/* BACK TO HOME */
+/* ==========================================
+   GO BACK HOME
+========================================== */
+
 
 function goHome() {
 
-    currentSection = "home";
+    currentFolder = null;
 
-    sectionHeading.textContent = "Documents & Resources";
+
+    pageTitle.textContent = "Learning Categories";
+
+
+    backButton.hidden = true;
+
 
     searchInput.value = "";
 
-    displayResources(resources);
+    clearSearch.style.display = "none";
 
-    backBtn.hidden = true;
+
+    render(resources);
 
 }
 
 
-/* BACK BUTTON EVENT */
-
-backBtn.addEventListener("click", goHome);
+backButton.addEventListener("click", goHome);
 
 
-/* SEARCH */
+/* ==========================================
+   SEARCH
+========================================== */
 
-searchInput.addEventListener("input", function() {
 
-    if (currentSection === "certifications") {
+function searchResources() {
 
-        displayResources(myCertifications);
+    const query = searchInput.value
+        .toLowerCase()
+        .trim();
 
-    } else if (currentSection === "documents") {
 
-        displayResources(myDocuments);
+    clearSearch.style.display = query ? "block" : "none";
 
-    } else {
 
-        displayResources(resources);
+    if (!query) {
+
+        pageTitle.textContent = currentFolder
+            ? getFolderTitle(currentFolder)
+            : "Learning Categories";
+
+
+        render(
+            currentFolder
+                ? folders[currentFolder]
+                : resources
+        );
+
+
+        return;
 
     }
+
+
+    const allItems = [
+
+        ...resources,
+
+        ...Object.values(folders).flat()
+
+    ];
+
+
+    const filtered = allItems.filter(function (item) {
+
+        return (
+
+            item.title.toLowerCase().includes(query) ||
+
+            item.description.toLowerCase().includes(query)
+
+        );
+
+    });
+
+
+    pageTitle.textContent = "Search Results";
+
+
+    render(filtered);
+
+}
+
+
+function getFolderTitle(id) {
+
+    const folder = resources.find(function (item) {
+
+        return item.id === id;
+
+    });
+
+
+    return folder ? folder.title : "Learning Categories";
+
+}
+
+
+searchInput.addEventListener("input", searchResources);
+
+
+/* ==========================================
+   CLEAR SEARCH
+========================================== */
+
+
+clearSearch.addEventListener("click", function () {
+
+    searchInput.value = "";
+
+    searchResources();
+
+    searchInput.focus();
 
 });
 
 
-/* INITIAL DISPLAY */
+/* ==========================================
+   INITIAL LOAD
+========================================== */
 
-displayResources(resources);
+
+render(resources);
